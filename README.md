@@ -1,0 +1,1 @@
+Implement stack using array and have a special condition in pop function is that it cannot pop "10" until we find 5 "10" consicutively, if we could not find it consicutively make it consecutive then pop the all 5 together
